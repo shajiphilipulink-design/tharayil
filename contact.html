@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tharayil Tourist Home | Contact Us</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<style>
+.contact-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-top: 1.25rem; }
+.contact-card { background-color: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); }
+.contact-card h3 { color: var(--color-primary); margin-bottom: 0.5rem; }
+.contact-meta { color: var(--color-muted); font-size: 0.95rem; margin-bottom: 0.75rem; }
+.contact-link { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 44px; padding: 0.5rem 1rem; background-color: var(--color-primary); color: var(--color-white); border-radius: 8px; font-weight: 600; text-decoration: none; }
+.contact-link:hover { background-color: var(--color-primary-light); text-decoration: none; }
+.contact-form { display: flex; flex-direction: column; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.35rem; }
+.form-group label { font-weight: 600; font-size: 0.92rem; color: var(--color-text); }
+.form-group input, .form-group textarea { min-height: 44px; padding: 0.6rem 0.8rem; border: 1px solid var(--color-border); border-radius: 8px; font-family: inherit; font-size: 1rem; }
+.form-group textarea { min-height: 120px; resize: vertical; }
+.form-group input:focus, .form-group textarea:focus { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+.map-wrap { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--color-border); height: 280px; background: var(--color-light-white); }
+@media (min-width: 768px) { .contact-grid { grid-template-columns: repeat(2, 1fr); } .map-wrap { height: 360px; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+<div class="container header-inner">
+<a href="index.html" class="brand">
+<span class="brand-name">Tharayil Tourist Home</span>
+<span class="brand-sub">Pulpally, Wayanad • Est. Early 1990s</span>
+</a>
+<nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+<a href="index.html">About Us</a>
+<a href="gallery.html">Rooms &amp; Gallery</a>
+<a href="info.html">Visitor Info</a>
+<a href="contact.html" class="active">Contact</a>
+</nav>
+<div class="header-controls">
+<button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+</div>
+</div>
+</header>
+
+<section class="section section-white">
+<div class="container">
+<h1 class="section-title">Contact Us</h1>
+<p class="section-subtitle">Get in touch for bookings, inquiries, or directions. We look forward to welcoming you.</p>
+
+<div class="contact-grid">
+<div class="contact-card">
+<h3>Phone / WhatsApp</h3>
+<p class="contact-meta">Call or message directly for quick responses in Malayalam, English, or Hindi.</p>
+<a href="tel:+919876543210" class="contact-link">📞 Call +91 9744 240 499</a>
+</div>
+<div class="contact-card">
+<h3>Email</h3>
+<p class="contact-meta">Send details for group bookings, long stays, or special requests.</p>
+<a href="mailto:contact@tharayiltouristhome.example" class="contact-link">✉️ Send Email</a>
+</div>
+<div class="contact-card">
+<h3>Address</h3>
+<p class="contact-meta">Tharayil Tourist Home<br>Q5P8+GMQ, Pulpally - Sultan Bathery Hwy, Thazheyangadi, Pulpally,<br>Wayanad, Kerala 673579, India</p>
+<a href="https://www.google.com/maps/dir//Tharayil+Tourist+Home,+Q5P8%2BGMQ,+Pulpally+-+Sultan+Bathery+Highway,+Thazheyangadi,+Pulpally,+Keralam,+India/data=!4m9!4m8!1m0!1m5!1m1!19sChIJR4yVI9XhpTsRICfwiAJWJhU!2m2!1d76.166727299999991!2d11.7862534!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer" class="contact-link">🗺 Open in Google Maps</a>
+</div>
+<div class="contact-card">
+<h3>Check-in / Reception Hours</h3>
+<p class="contact-meta">Open daily from early morning until late evening.<br>Early check-in available by advance notice.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section-light">
+<div class="container">
+<h2 class="section-title" style="font-size:1.45rem;">Send a Message</h2>
+<p class="section-subtitle">Fields are placeholders — connect this to a form backend or replace with a booking widget when ready.</p>
+<div class="contact-card" style="max-width:720px;">
+<form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! This is a demo form.');">
+<div class="form-group">
+<label for="name">Your Name</label>
+<input type="text" id="name" name="name" placeholder="John Doe" required />
+</div>
+<div class="form-group">
+<label for="email">Email Address</label>
+<input type="email" id="email" name="email" placeholder="john@example.com" required />
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+</div>
+<div class="form-group">
+<label for="message">Message</label>
+<textarea id="message" name="message" placeholder="I would like to book a room for 2 guests on..." required></textarea>
+</div>
+<button type="submit" class="btn btn-primary" style="width:fit-content;">Send Message</button>
+</form>
+</div>
+</div>
+</section>
+<section class="section section-white">
+<div class="container">
+<h2 class="section-title" style="font-size:1.45rem;">How to Reach Us</h2>
+<div >
+<a href="https://www.google.com/maps/dir//Tharayil+Tourist+Home,+Q5P8%2BGMQ,+Pulpally+-+Sultan+Bathery+Highway,+Thazheyangadi,+Pulpally,+Keralam,+India/data=!4m9!4m8!1m0!1m5!1m1!19sChIJR4yVI9XhpTsRICfwiAJWJhU!2m2!1d76.166727299999991!2d11.7862534!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer" class="contact-link">🗺 Open in Google Maps</a>
+</div>
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="container">
+<p>&copy; 2026 Tharayil Tourist Home, Pulpally, Wayanad. All rights reserved.</p>
+</div>
+</footer>
+
+<script src="script.js?v=3"></script>
+</body>
+</html>

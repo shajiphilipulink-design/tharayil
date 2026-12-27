@@ -1,0 +1,218 @@
+[
+{
+"id": "checkin",
+"question": {
+"en": "Check-in & Check-out times",
+"ml": "ചെക്ക്-ഇൻ, ചെക്ക്-ഔട്ട് സമയം",
+"hi": "चेक-इन और चेक-आउट समय",
+"kn": "ಚೆಕ್-ಇನ್ ಮತ್ತು ಚೆಕ್-ಔಟ್ ಸಮಯ",
+"ta": "செக்-இன் & செக்-அவுட் நேரம்",
+"fr": "Heures d'arrivée et de départ",
+"es": "Horarios de entrada y salida",
+"la": "Horae adventus et discessus",
+"ne": "चेक-इन र चेक-आउट समय"
+},
+"keywords": {
+"en": ["check in", "check out", "checkin", "checkout", "time", "timing", "arrival"],
+"ml": ["ചെക്ക് ഇൻ", "ചെക്ക് ഔട്ട്", "സമയം", "time", "checkin"],
+"hi": ["चेक इन", "चेक आउट", "समय", "time", "checkin"],
+"kn": ["ಚೆಕ್ ಇನ್", "ಚೆಕ್ ಔಟ್", "ಸಮಯ", "time", "checkin"],
+"ta": ["செக் இன்", "செக் அவுட்", "நேரம்", "time", "checkin"],
+"fr": ["arrivée", "arrivee", "départ", "depart", "heure", "check in"],
+"es": ["entrada", "salida", "hora", "llegada", "check in"],
+"la": ["hora", "adventus", "discessus", "tempus"],
+"ne": ["चेक इन", "चेक आउट", "समय", "time"]
+},
+"answer": {
+"en": "Check-in is from 12:00 PM and check-out is at 11:00 AM. Early check-in depends on availability—please call or WhatsApp us in advance.",
+"ml": "ചെക്ക്-ഇൻ സമയം ഉച്ചയ്ക്ക് 12:00 മണി മുതൽ, ചെക്ക്-ഔട്ട് രാവിലെ 11:00 മണി വരെയാണ്. നേരത്തെയുള്ള ചെക്ക്-ഇൻ ലഭ്യതയ്ക്ക് വിധേയമായിരിക്കും.",
+"hi": "चेक-इन दोपहर 12:00 बजे से और चेक-आउट सुबह 11:00 बजे तक है। जल्दी चेक-इन के लिए कृपया पहले कॉल या व्हाट्सएप करें।",
+"kn": "ಚೆಕ್-ಇನ್ ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮತ್ತು ಚೆಕ್-ಔಟ್ ಬೆಳಿಗ್ಗೆ 11:00 ಕ್ಕೆ. ಬೇಗ ಚೆಕ್-ಇನ್ ಲಭ್ಯತೆಗೆ ಒಳಪಟ್ಟಿರುತ್ತದೆ.",
+"ta": "செக்-இன் மதியம் 12:00 மணி முதல், செக்-அவுட் காலை 11:00 மணி வரை. முன்கூட்டிய செக்-இன் அறை இருப்பைப் பொறுத்தது.",
+"fr": "L'arrivée se fait à partir de 12h00 et le départ à 11h00. L'arrivée anticipée dépend de la disponibilité.",
+"es": "La entrada es a partir de las 12:00 PM y la salida a las 11:00 AM. La entrada anticipada depende de la disponibilidad.",
+"la": "Adventus a meridie (12:00) et discessus hora undecima (11:00) est.",
+"ne": "चेक-इन दिउँसो १२:०० बजे देखि र चेक-आउट बिहान ११:०० बजे सम्म छ। छिटो चेक-इनको लागि कृपया पहिले फोन वा ह्वाट्सएप गर्नुहोस्।"
+}
+},
+{
+"id": "parking",
+"question": {
+"en": "Do you have parking?",
+"ml": "പാർക്കിംഗ് സൗകര്യം ഉണ്ടോ?",
+"hi": "क्या पार्किंग उपलब्ध है?",
+"kn": "ಪಾರ್ಕಿಂಗ್ ಸೌಲಭ್ಯ ಇದೆಯೇ?",
+"ta": "பார்க்கிங் வசதி உள்ளதா?",
+"fr": "Avez-vous un parking ?",
+"es": "¿Tienen estacionamiento?",
+"la": "Estne locus vehiculis?",
+"ne": "के पार्किङ सुविधा छ?"
+},
+"keywords": {
+"en": ["parking", "car", "bike", "vehicle", "park"],
+"ml": ["പാർക്കിംഗ്", "കാർ", "ബൈക്ക്", "parking", "car"],
+"hi": ["पार्किंग", "कार", "बाइक", "वाहन", "parking"],
+"kn": ["ಪಾರ್ಕಿಂಗ್", "ಕಾರ್", "ಬೈಕ್", "parking"],
+"ta": ["பார்க்கிங்", "கார்", "பைக்", "parking"],
+"fr": ["parking", "voiture", "stationnement", "moto"],
+"es": ["estacionamiento", "parking", "coche", "auto", "moto"],
+"la": ["vehiculum", "locus", "parking"],
+"ne": ["पार्किङ", "गाडी", "बाइक", "parking"]
+},
+"answer": {
+"en": "Yes, free on-site parking is available for guests staying at Tharayil Tourist Home.",
+"ml": "ഉണ്ട്, തറയിൽ ടൂറിസ്റ്റ് ഹോമിൽ താമസിക്കുന്ന അതിഥികൾക്ക് സൗജന്യ പാർക്കിംഗ് സൗകര്യം ലഭ്യമാണ്.",
+"hi": "जी हाँ, थरयिल टूरिस्ट होम में ठहरने वाले मेहमानों के लिए निःशुल्क पार्किंग उपलब्ध है।",
+"kn": "ಹೌದು, ತರಯಿಲ್ ಟೂರಿಸ್ಟ್ ಹೋಮ್‌ನಲ್ಲಿ ತಂಗುವ ಅತಿಥಿಗಳಿಗೆ ಉಚಿತ ಪಾರ್ಕಿಂಗ್ ಲಭ್ಯವಿದೆ.",
+"ta": "ஆம், தரயில் டூரிஸ்ட் ஹோமில் தங்கும் விருந்தினர்களுக்கு இலவச பார்க்கிங் வசதி உள்ளது.",
+"fr": "Oui, un parking gratuit sur place est disponible pour nos clients.",
+"es": "Sí, hay estacionamiento gratuito disponible para nuestros huéspedes.",
+"la": "Etiam, locus vehiculis gratuitus hospitibus patet.",
+"ne": "हो, थरयिल टुरिस्ट होममा बस्ने पाहुनाहरूका लागि निःशुल्क पार्किङ सुविधा उपलब्ध छ।"
+}
+},
+{
+"id": "rooms",
+"question": {
+"en": "What types of rooms are available?",
+"ml": "ഏതൊക്കെ തരം റൂമുകളാണ് ഉള്ളത്?",
+"hi": "किस प्रकार के कमरे उपलब्ध हैं?",
+"kn": "ಯಾವ ರೀತಿಯ ಕೊಠಡಿಗಳು ಲಭ್ಯವಿವೆ?",
+"ta": "என்ன வகையான அறைகள் உள்ளன?",
+"fr": "Quels types de chambres sont disponibles ?",
+"es": "¿Qué tipos de habitaciones hay?",
+"la": "Qualia cubicula praesto sunt?",
+"ne": "कस्ता प्रकारका कोठाहरू उपलब्ध छन्?"
+},
+"keywords": {
+"en": ["room", "rooms", "ac", "non ac", "deluxe", "standard", "family", "rate", "price", "tariff"],
+"ml": ["റൂം", "മുറി", "എസി", "വാടക", "room", "price"],
+"hi": ["कमरा", "कमरे", "एसी", "किराया", "दाम", "room", "price"],
+"kn": ["ಕೊಠಡಿ", "ರೂಮ್", "ಬೆಲೆ", "ಎಸಿ", "room"],
+"ta": ["அறை", "அறைகள்", "வாடகை", "room", "price"],
+"fr": ["chambre", "chambres", "tarif", "prix", "famille", "clim"],
+"es": ["habitación", "habitacion", "precio", "tarifa", "familia"],
+"la": ["cubiculum", "pretium", "familia"],
+"ne": ["कोठा", "एसी", "मूल्य", "भाडा", "room"]
+},
+"answer": {
+"en": "We offer Standard (Non-AC), Deluxe (AC), and Family rooms. Check the Rooms & Gallery page for photos, or WhatsApp us for current rates.",
+"ml": "സ്റ്റാൻഡേർഡ് (നോൺ-എസി), ഡീലക്സ് (എസി), ഫാമിലി റൂമുകൾ ഞങ്ങൾ നൽകുന്നു. ഫോട്ടോകൾക്കായി ഗാലറി പേജ് കാണുക, നിരക്കുകൾക്ക് വാട്ട്സാപ്പിൽ ബന്ധപ്പെടുക.",
+"hi": "हमारे पास स्टैंडर्ड (नॉन-एसी), डीलक्स (एसी) और फैमिली रूम उपलब्ध हैं। फोटो के लिए गैलरी पेज देखें और किराये के लिए व्हाट्सएप करें।",
+"kn": "ನಮ್ಮಲ್ಲಿ ಸ್ಟ್ಯಾಂಡರ್ಡ್ (ನಾನ್-ಎಸಿ), ಡಿಲಕ್ಸ್ (ಎಸಿ) ಮತ್ತು ಫ್ಯಾಮಿಲಿ ಕೊಠಡಿಗಳಿವೆ. ಫೋಟೋಗಳಿಗಾಗಿ ಗ್ಯಾಲರಿ ಪುಟವನ್ನು ನೋಡಿ.",
+"ta": "ஸ்டாண்டர்ட் (நான்-ஏசி), டீலக்ஸ் (ஏசி), மற்றும் குடும்ப அறைகள் உள்ளன. புகைப்படங்களுக்கு கேலரி பக்கத்தைப் பார்க்கவும்.",
+"fr": "Nous proposons des chambres Standard (non climatisées), Deluxe (climatisées) et Familiales. Consultez la page Galerie pour les photos.",
+"es": "Ofrecemos habitaciones Estándar (sin A/C), Deluxe (con A/C) y Familiares. Visite la página de Galería para ver fotos.",
+"la": "Cubicula ordinaria, pretiosa et familiaria offerimus. Vide paginam imaginum.",
+"ne": "हामीसँग स्ट्यान्डर्ड (नन-एसी), डिलक्स (एसी) र फेमिली कोठाहरू उपलब्ध छन्। फोटोहरूको लागि ग्यालरी पेज हेर्नुहोस्।"
+}
+},
+{
+"id": "location",
+"question": {
+"en": "Where are you located?",
+"ml": "സ്ഥലം എവിടെയാണ്?",
+"hi": "होटल कहाँ स्थित है?",
+"kn": "ಇದು ಎಲ್ಲಿದೆ?",
+"ta": "இடம் எங்கே உள்ளது?",
+"fr": "Où êtes-vous situés ?",
+"es": "¿Dónde están ubicados?",
+"la": "Ubi siti estis?",
+"ne": "यो कहाँ अवस्थित छ?"
+},
+"keywords": {
+"en": ["location", "address", "where", "map", "pulpally", "wayanad", "directions"],
+"ml": ["സ്ഥലം", "വിലാസം", "പുൽപ്പള്ളി", "വയനാട്", "location", "map"],
+"hi": ["पता", "कहाँ", "पुलपल्ली", "वायनाड", "नक्शा", "location"],
+"kn": ["ವಿಳಾಸ", "ಎಲ್ಲಿ", "ಪುಲ್ಪಲ್ಲಿ", "ವಯನಾಡು", "location"],
+"ta": ["முகவரி", "எங்கே", "புல்பள்ளி", "வயநாடு", "location"],
+"fr": ["adresse", "où", "ou", "carte", "pulpally", "wayanad"],
+"es": ["ubicación", "ubicacion", "dirección", "direccion", "mapa"],
+"la": ["locus", "pulpally", "wayanad", "via"],
+"ne": ["ठेगाना", "कहाँ", "पुलपल्ली", "वायनाड", "location"]
+},
+"answer": {
+"en": "We are located in the Tharayil family's three-story building in Pulpally town, Wayanad, Kerala. See the Contact page for the Google Map.",
+"ml": "കേരളത്തിലെ വയനാട് ജില്ലയിലെ പുൽപ്പള്ളി പട്ടണത്തിൽ തറയിൽ കുടുംബത്തിന്റെ മൂന്ന് നില കെട്ടിടത്തിലാണ് ഞങ്ങൾ സ്ഥിതി ചെയ്യുന്നത്. മാപ്പിനായി കോൺടാക്റ്റ് പേജ് കാണുക.",
+"hi": "हम केरल के वायनाड जिले के पुलपल्ली कस्बे में थरयिल परिवार की तीन मंजिला इमारत में स्थित हैं। मैप के लिए कॉन्टैक्ट पेज देखें।",
+"kn": "ನಾವು ಕೇರಳದ ವಯನಾಡು ಜಿಲ್ಲೆಯ ಪುಲ್ಪಲ್ಲಿ ಪಟ್ಟಣದಲ್ಲಿರುವ ತರಯಿಲ್ ಕುಟುಂಬದ ಮೂರು ಮಹಡಿಗಳ ಕಟ್ಟಡದಲ್ಲಿದ್ದೇವೆ.",
+"ta": "கேரளாவின் வயநாடு மாவட்டத்திலுள்ள புல்பள்ளி நகரில் தரயில் குடும்பத்தின் மூன்று மாடி கட்டிடத்தில் நாங்கள் உள்ளோம்.",
+"fr": "Nous sommes situés dans le bâtiment de trois étages de la famille Tharayil à Pulpally, Wayanad, Kerala.",
+"es": "Estamos ubicados en el edificio de tres pisos de la familia Tharayil en Pulpally, Wayanad, Kerala.",
+"la": "In aedificio trium tabulatorum familiae Tharayil in Pulpally, Wayanad sumus.",
+"ne": "हामी केरलको वायनाड जिल्लाको पुलपल्ली बजारमा थरयिल परिवारको तीन तले भवनमा अवस्थित छौं।"
+}
+},
+{
+"id": "history",
+"question": {
+"en": "About Tharayil Tourist Home",
+"ml": "തറയിൽ ടൂറിസ്റ്റ് ഹോമിനെക്കുറിച്ച്",
+"hi": "थरयिल टूरिस्ट होम के बारे में",
+"kn": "ತರಯಿಲ್ ಟೂರಿಸ್ಟ್ ಹೋಮ್ ಬಗ್ಗೆ",
+"ta": "தரயில் டூரிஸ்ட் ஹோம் பற்றி",
+"fr": "À propos de Tharayil Tourist Home",
+"es": "Acerca de Tharayil Tourist Home",
+"la": "De Deversorio Tharayil",
+"ne": "थरयिल टुरिस्ट होमको बारेमा"
+},
+"keywords": {
+"en": ["about", "history", "founded", "joseph", "viju", "biju", "family", "1980"],
+"ml": ["ചരിത്രം", "ജോസഫ്", "വിജു", "ബിജു", "1980", "about"],
+"hi": ["इतिहास", "जोसेफ", "विजु", "बिजु", "परिवार", "1980"],
+"kn": ["ಇತಿಹಾಸ", "ಜೋಸೆಫ್", "ವಿಜು", "ಬಿಜು", "1980"],
+"ta": ["வரலாறு", "ஜோசப்", "விஜு", "பிஜு", "1980"],
+"fr": ["histoire", "fondateur", "joseph", "viju", "famille"],
+"es": ["historia", "fundador", "joseph", "viju", "familia"],
+"la": ["historia", "conditor", "joseph", "familia"],
+"ne": ["इतिहास", "जोसेफ", "विजु", "परिवार", "1980"]
+},
+"answer": {
+"en": "Established in the early 1980s by Mr. Joseph, Tharayil Tourist Home is currently managed by Mr. Viju Joseph, offering trusted family hospitality in Pulpally.",
+"ml": "1980-കളുടെ തുടക്കത്തിൽ ശ്രീ. ജോസഫ് സ്ഥാപിച്ച തറയിൽ ടൂറിസ്റ്റ് ഹോം ഇപ്പോൾ ശ്രീ. വിജു ജോസഫിന്റെ നേതൃത്വത്തിലാണ് പ്രവർത്തിക്കുന്നത്.",
+"hi": "1980 के दशक की शुरुआत में श्री जोसेफ द्वारा स्थापित, थरयिल टूरिस्ट होम का संचालन वर्तमान में श्री विजु जोसेफ द्वारा किया जाता है।",
+"kn": "1980 ರ ದಶಕದ ಆರಂಭದಲ್ಲಿ ಶ್ರೀ ಜೋಸೆಫ್ ಅವರಿಂದ ಸ್ಥಾಪಿಸಲ್ಪಟ್ಟ ತರಯಿಲ್ ಟೂರಿಸ್ಟ್ ಹೋಮ್ ಅನ್ನು ಪ್ರಸ್ತುತ ಶ್ರೀ ವಿಜು ಜೋಸೆಫ್ ಅವರು ನಿರ್ವಹಿಸುತ್ತಿದ್ದಾರೆ.",
+"ta": "1980-களின் தொடக்கத்தில் திரு. ஜோசப் அவர்களால் நிறுவப்பட்ட தரயில் டூரிஸ்ட் ஹோம் தற்போது திரு. விஜு ஜோசப் அவர்களால் நிர்வகிக்கப்படுகிறது.",
+"fr": "Fondé au début des années 1980 par M. Joseph, Tharayil Tourist Home est aujourd'hui dirigé par M. Viju Joseph.",
+"es": "Fundado a principios de los años 80 por el Sr. Joseph, Tharayil Tourist Home es dirigido actualmente por el Sr. Viju Joseph.",
+"la": "Inceptum annis 1980 a Domino Joseph, nunc a Domino Viju Joseph regitur.",
+"ne": "१९८० को दशकको सुरुमा श्री जोसेफद्वारा स्थापित थरयिल टुरिस्ट होम हाल श्री विजु जोसेफद्वारा सञ्चालित छ।"
+}
+},
+{
+"id": "contact",
+"question": {
+"en": "How to book or contact us?",
+"ml": "എങ്ങനെ ബുക്ക് ചെയ്യാം / ബന്ധപ്പെടാം?",
+"hi": "बुकिंग या संपर्क कैसे करें?",
+"kn": "ಬುಕ್ ಮಾಡುವುದು ಅಥವಾ ಸಂಪರ್ಕಿಸುವುದು ಹೇಗೆ?",
+"ta": "முன்பதிவு / தொடர்பு கொள்வது எப்படி?",
+"fr": "Comment réserver ou nous contacter ?",
+"es": "¿Cómo reservar o contactarnos?",
+"la": "Quomodo reservare vel nos contactare?",
+"ne": "कसरी बुक वा सम्पर्क गर्ने?"
+},
+"keywords": {
+"en": ["book", "booking", "contact", "phone", "number", "whatsapp", "call", "reserve"],
+"ml": ["ബുക്ക്", "ഫോൺ", "നമ്പർ", "വാട്ട്സാപ്പ്", "വിളിക്കാൻ", "contact"],
+"hi": ["बुक", "बुकिंग", "फोन", "नंबर", "व्हाट्सएप", "संपर्क"],
+"kn": ["ಬುಕ್", "ಫೋನ್", "ನಂಬರ್", "ಸಂಪರ್ಕ", "contact"],
+"ta": ["புக்", "போன்", "எண்", "வாட்ஸ்அப்", "தொடர்பு"],
+"fr": ["réserver", "reserver", "contact", "téléphone", "whatsapp"],
+"es": ["reservar", "contacto", "teléfono", "telefono", "whatsapp"],
+"la": ["reservare", "telephonum", "contact"],
+"ne": ["बुक", "फोन", "नम्बर", "सम्पर्क", "ह्वाट्सएप"]
+},
+"answer": {
+"en": "Please call or message us on WhatsApp using the buttons on the Contact page for quick bookings and availability.",
+"ml": "വേഗത്തിലുള്ള ബുക്കിംഗിനും മുറികളുടെ ലഭ്യതയ്ക്കും കോൺടാക്റ്റ് പേജിലെ ഫോൺ അല്ലെങ്കിൽ വാട്ട്സാപ്പ് ബട്ടണുകൾ ഉപയോഗിച്ച് ഞങ്ങളെ ബന്ധപ്പെടുക.",
+"hi": "त्वरित बुकिंग और उपलब्धता के लिए कृपया कॉन्टैक्ट पेज पर दिए गए फोन या व्हाट्सएप बटन का उपयोग करें।",
+"kn": "ತ್ವರಿತ ಬುಕಿಂಗ್‌ಗಾಗಿ ಸಂಪರ್ಕ ಪುಟದಲ್ಲಿರುವ ಫೋನ್ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಬಟನ್‌ಗಳನ್ನು ಬಳಸಿ.",
+"ta": "விரைவான முன்பதிவுக்கு தொடர்பு பக்கத்தில் உள்ள தொலைபேசி அல்லது வாட்ஸ்அப் பொத்தான்களைப் பயன்படுத்தவும்.",
+"fr": "Veuillez nous appeler ou nous écrire sur WhatsApp via la page Contact pour connaître les disponibilités.",
+"es": "Llámenos o envíenos un mensaje por WhatsApp desde la página de Contacto para reservas rápidas.",
+"la": "Voca nos vel mitte nuntium per paginam contactus.",
+"ne": "छिटो बुकिङ र उपलब्धताको लागि कृपया कन्ट्याक्ट पेजको फोन वा ह्वाट्सएप बटन प्रयोग गर्नुहोस्।"
+}
+}
+]
