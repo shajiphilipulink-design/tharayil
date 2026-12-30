@@ -1,340 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Tharayil Tourist Home | Rooms &amp; Gallery</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link
-href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap"
-rel="stylesheet"
-/>
-<link rel="stylesheet" href="style.css" />
-<style>
-/* Gallery-specific styles (using your style.css color variables) */
-.room-summary {
-max-width: 820px;
-margin: 0 auto 2rem;
-text-align: center;
-}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tharayil Tourist Home | Rooms &amp; Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Gallery-specific styles (using your style.css color variables) */
+    .room-summary {
+      max-width: 820px;
+      margin: 0 auto 2rem;
+      text-align: center;
+    }
 
-.room-types {
-display: flex;
-flex-wrap: wrap;
-justify-content: center;
-gap: 0.6rem;
-margin: 1rem 0 1.25rem;
-}
+    .room-types {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin: 1rem 0 1.25rem;
+    }
 
-.room-badge {
-padding: 0.45rem 1rem;
-border: 1px solid var(--color-primary);
-background-color: var(--color-white);
-color: var(--color-primary);
-border-radius: 999px;
-font-size: 0.92rem;
-font-weight: 600;
-}
+    .room-badge {
+      padding: 0.45rem 1rem;
+      border: 1px solid var(--color-primary);
+      background-color: var(--color-white);
+      color: var(--color-primary);
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
 
-.amenities-list {
-list-style: none;
-margin: 0 auto;
-padding: 0;
-display: inline-grid;
-grid-template-columns: 1fr;
-gap: 0.45rem 1.75rem;
-text-align: left;
-font-size: 0.95rem;
-color: var(--color-text);
-}
+    .amenities-list {
+      list-style: none;
+      margin: 0 auto;
+      padding: 0;
+      display: inline-grid;
+      grid-template-columns: 1fr;
+      gap: 0.45rem 1.75rem;
+      text-align: left;
+      font-size: 0.95rem;
+      color: var(--color-text);
+    }
 
-.amenities-list li::before {
-content: "✓ ";
-color: var(--color-primary);
-font-weight: 700;
-}
+    .amenities-list li::before {
+      content: "✓ ";
+      color: var(--color-primary);
+      font-weight: 700;
+    }
 
-.gallery-grid {
-display: grid;
-grid-template-columns: 1fr;
-gap: 1rem;
-}
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
 
-.gallery-item {
-margin: 0;
-border-radius: var(--radius);
-overflow: hidden;
-border: 1px solid var(--color-border);
-background-color: var(--color-white);
-cursor: pointer;
-box-shadow: var(--shadow);
-transition: transform 0.2s ease;
-}
+    .gallery-item {
+      margin: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--color-border);
+      background-color: var(--color-white);
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
 
-.gallery-item:hover {
-transform: translateY(-2px);
-}
+    .gallery-item:hover {
+      transform: scale(1.03) translateY(-6px);
+      border-color: var(--color-primary);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
+    }
 
-.gallery-item img {
-display: block;
-width: 100%;
-aspect-ratio: 4 / 3;
-object-fit: cover;
-}
+    .gallery-item img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
 
-.gallery-caption {
-padding: 0.65rem 0.75rem;
-font-size: 0.88rem;
-color: var(--color-muted);
-text-align: center;
-}
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
 
-/* Full-screen Lightbox */
-.lightbox {
-display: none;
-position: fixed;
-inset: 0;
-z-index: 2000;
-background-color: rgba(12, 38, 25, 0.94);
-align-items: center;
-justify-content: center;
-padding: 1rem;
-flex-direction: column;
-}
+    .gallery-caption {
+      padding: 0.7rem 0.85rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--color-text);
+      text-align: center;
+      background-color: var(--color-white);
+      border-top: 1px solid var(--color-border);
+    }
 
-.lightbox.open {
-display: flex;
-}
+    @media (min-width: 640px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.35rem;
+      }
+    }
 
-.lightbox img {
-max-width: 100%;
-max-height: 80vh;
-border-radius: 8px;
-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-}
+    @media (min-width: 900px) {
+      .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+    }
 
-.lightbox-caption {
-color: var(--color-white);
-margin-top: 0.75rem;
-font-size: 0.95rem;
-text-align: center;
-}
+    @media (min-width: 1200px) {
+      .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.65rem;
+      }
+    }
 
-.lightbox-close {
-position: absolute;
-top: 1rem;
-right: 1rem;
-min-width: 44px;
-min-height: 44px;
-border: 1px solid rgba(255, 255, 255, 0.5);
-border-radius: 50%;
-background: rgba(20, 61, 41, 0.8);
-color: var(--color-white);
-font-size: 1.4rem;
-cursor: pointer;
-}
+    /* Full-screen Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background-color: rgba(12, 38, 25, 0.94);
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      flex-direction: column;
+    }
 
-@media (min-width: 640px) {
-.amenities-list {
-grid-template-columns: repeat(2, auto);
-}
+    .lightbox.open {
+      display: flex;
+    }
 
-.gallery-grid {
-grid-template-columns: repeat(2, 1fr);
-gap: 1.1rem;
-}
+    .lightbox img {
+      max-width: 100%;
+      max-height: 80vh;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
 
-.gallery-item:last-child {
-grid-column: 1 / -1;
-}
+    .lightbox-caption {
+      color: var(--color-white);
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      text-align: center;
+    }
 
-.gallery-item:last-child img {
-aspect-ratio: 16 / 9;
-}
-}
+    .lightbox-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      min-width: 44px;
+      min-height: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 50%;
+      background: rgba(20, 61, 41, 0.8);
+      color: var(--color-white);
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
 
-/* Balanced 5-image desktop layout: 3 on top row, 2 wider on bottom row */
-@media (min-width: 900px) {
-.gallery-grid {
-grid-template-columns: repeat(6, 1fr);
-gap: 1.25rem;
-}
+    @media (min-width: 640px) {
+      .amenities-list {
+        grid-template-columns: repeat(2, auto);
+      }
 
-.gallery-item:nth-child(1),
-.gallery-item:nth-child(2),
-.gallery-item:nth-child(3) {
-grid-column: span 2;
-}
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.1rem;
+      }
 
-.gallery-item:nth-child(4),
-.gallery-item:nth-child(5) {
-grid-column: span 3;
-}
+      .gallery-item:last-child {
+        grid-column: 1 / -1;
+      }
 
-.gallery-item:last-child {
-grid-column: span 3;
-}
+      .gallery-item:last-child img {
+        aspect-ratio: 16 / 9;
+      }
+    }
 
-.gallery-item:nth-child(4) img,
-.gallery-item:nth-child(5) img {
-aspect-ratio: 16 / 10;
-}
-}
-</style>
+    /* Balanced 5-image desktop layout: 3 on top row, 2 wider on bottom row */
+    @media (min-width: 900px) {
+      .gallery-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 1.25rem;
+      }
+
+      .gallery-item:nth-child(1),
+      .gallery-item:nth-child(2),
+      .gallery-item:nth-child(3) {
+        grid-column: span 2;
+      }
+
+      .gallery-item:nth-child(4),
+      .gallery-item:nth-child(5) {
+        grid-column: span 3;
+      }
+
+      .gallery-item:last-child {
+        grid-column: span 3;
+      }
+
+      .gallery-item:nth-child(4) img,
+      .gallery-item:nth-child(5) img {
+        aspect-ratio: 16 / 10;
+      }
+    }
+  </style>
 </head>
 <body>
 
-<!-- Header & Navigation -->
-<header class="site-header">
-<div class="container header-inner">
-<a href="index.html" class="brand">
-<span class="brand-name">Tharayil Tourist Home</span>
-<span class="brand-sub">Pulpally, Wayanad • Est. Early 1990s</span>
-</a>
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Tharayil Tourist Home</span>
+        <span class="brand-sub">Pulpally, Wayanad • Est. Early 1990s</span>
+      </a>
 
-<nav class="site-nav" id="site-nav" aria-label="Main Navigation">
-<a href="index.html">About Us</a>
-<a href="gallery.html" class="active">Rooms &amp; Gallery</a>
-<a href="info.html">Visitor Info</a>
-<a href="contact.html">Contact</a>
-</nav>
+      <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+        <a href="index.html">About Us</a>
+        <a href="gallery.html" class="active">Rooms &amp; Gallery</a>
+        <a href="info.html">Visitor Info</a>
+        <a href="contact.html">Contact</a>
+      </nav>
 
-<div class="header-controls">
-<button
-class="nav-toggle"
-id="nav-toggle"
-aria-label="Toggle Menu"
-aria-expanded="false"
->
-☰
-</button>
-</div>
-</div>
-</header>
+      <div class="header-controls">
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
 
-<!-- Rooms & Image Gallery -->
-<section class="section section-white">
-<div class="container">
-<div class="room-summary">
-<h1 class="section-title" style="text-align: center;">Rooms &amp; Gallery</h1>
-<p class="section-subtitle" style="text-align: center;">
-Clean, well-ventilated rooms with an outside view for solo travellers, families, and groups at Tharayil Tourist Home.
-</p>
+  <!-- Rooms & Image Gallery -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="room-summary">
+        <h1 class="section-title" style="text-align: center;">Rooms &amp; Gallery</h1>
+        <p class="section-subtitle" style="text-align: center;">
+          Discover the newly inaugurated Tharayil Tourist Home — fresh interiors, modern furnishings, and a warm stay for every guest.
+        </p>
 
-<div class="room-types">
-<span class="room-badge">Single Rooms</span>
-<span class="room-badge">Double Rooms</span>
-<span class="room-badge">Dormitories</span>
-</div>
+        <div class="room-types">
+          <span class="room-badge">Single Rooms</span>
+          <span class="room-badge">Double Rooms</span>
+          <span class="room-badge">Dormitories</span>
+        </div>
 
-<ul class="amenities-list">
-<li>Bath-attached rooms</li>
-<li>European closet</li>
-<li>Washbasin &amp; mirror</li>
-<li>Table &amp; chair in every room</li>
-<li>Well-ventilated interiors</li>
-<li>Outside view from rooms</li>
-</ul>
-</div>
+        <ul class="amenities-list">
+          <li>Well-furnished rooms with 1 / 2 / multiple beds</li>
+          <li>Table &amp; chair in every room</li>
+          <li>Drinking water, kettle &amp; glass</li>
+          <li>Complimentary coffee / tea</li>
+          <li>Bath-attached rooms</li>
+          <li>European closet, washbasin &amp; medium mirror</li>
+          <li>Hot &amp; normal water</li>
+          <li>Well-ventilated interiors</li>
+          <li>Outside view from rooms</li>
+          <li>Free WiFi</li>
+          <li>24 / 7 reception service</li>
+        </ul>
+      </div>
 
-<div class="gallery-grid" id="gallery-grid">
-<figure class="gallery-item">
-<img
-src="imgs/room1.jpeg"
-alt="Tharayil Tourist Home Room 1"
-/>
-<figcaption class="gallery-caption">Room View 1</figcaption>
-</figure>
+      <div class="gallery-grid" id="gallery-grid">
+        <figure class="gallery-item">
+          <img src="imgs/new1.jpeg" alt="Tharayil Tourist Home Interior 1" />
+          <figcaption class="gallery-caption">Welcoming Interiors</figcaption>
+        </figure>
 
-<figure class="gallery-item">
-<img
-src="imgs/room2.jpeg"
-alt="Tharayil Tourist Home Room 2"
-/>
-<figcaption class="gallery-caption">Room View 2</figcaption>
-</figure>
+        <figure class="gallery-item">
+          <img src="imgs/new2.jpeg" alt="Tharayil Tourist Home Interior 2" />
+          <figcaption class="gallery-caption">Comfortable Stay</figcaption>
+        </figure>
 
-<figure class="gallery-item">
-<img
-src="imgs/room3.jpeg"
-alt="Tharayil Tourist Home Room 3"
-/>
-<figcaption class="gallery-caption">Room View 3</figcaption>
-</figure>
+        <figure class="gallery-item">
+          <img src="imgs/new3.jpeg" alt="Tharayil Tourist Home Interior 3" />
+          <figcaption class="gallery-caption">Fresh New Look</figcaption>
+        </figure>
 
-<figure class="gallery-item">
-<img
-src="imgs/room4.jpeg"
-alt="Tharayil Tourist Home Room 4"
-/>
-<figcaption class="gallery-caption">Room View 4</figcaption>
-</figure>
+        <figure class="gallery-item">
+          <img src="imgs/new4.jpeg" alt="Tharayil Tourist Home Interior 4" />
+          <figcaption class="gallery-caption">Relax &amp; Unwind</figcaption>
+        </figure>
 
-<figure class="gallery-item">
-<img
-src="imgs/room5.jpeg"
-alt="Tharayil Tourist Home Room 5"
-/>
-<figcaption class="gallery-caption">Room View 5</figcaption>
-</figure>
-</div>
-</div>
-</section>
+        <figure class="gallery-item">
+          <img src="imgs/new6.jpeg" alt="Tharayil Tourist Home Interior 5" />
+          <figcaption class="gallery-caption">Spacious Rooms</figcaption>
+        </figure>
 
-<!-- Lightbox Overlay -->
-<div class="lightbox" id="lightbox" aria-hidden="true">
-<button class="lightbox-close" id="lightbox-close" aria-label="Close image">✕</button>
-<img id="lightbox-img" src="" alt="" />
-<p class="lightbox-caption" id="lightbox-caption"></p>
-</div>
+        <figure class="gallery-item">
+          <img src="imgs/new7.jpeg" alt="Tharayil Tourist Home Interior 6" />
+          <figcaption class="gallery-caption">Modern Furnishings</figcaption>
+        </figure>
 
-<!-- Footer -->
-<footer class="site-footer">
-<div class="container">
-<p>
-&copy; 2026 Tharayil Tourist Home, Pulpally, Wayanad.
-All rights reserved.
-</p>
-</div>
-</footer>
+        <figure class="gallery-item">
+          <img src="imgs/new8.jpeg" alt="Tharayil Tourist Home Interior 7" />
+          <figcaption class="gallery-caption">Thoughtful Amenities</figcaption>
+        </figure>
 
-<!-- Lightbox script -->
-<script>
-const galleryItems = document.querySelectorAll('.gallery-item');
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = document.getElementById('lightbox-img');
-const lightboxCaption = document.getElementById('lightbox-caption');
-const lightboxClose = document.getElementById('lightbox-close');
+        <figure class="gallery-item">
+          <img src="imgs/new9.jpeg" alt="Tharayil Tourist Home Interior 8" />
+          <figcaption class="gallery-caption">Clean &amp; Bright</figcaption>
+        </figure>
 
-galleryItems.forEach((item) => {
-item.addEventListener('click', () => {
-const img = item.querySelector('img');
-const caption = item.querySelector('figcaption');
-lightboxImg.src = img.src;
-lightboxImg.alt = img.alt;
-lightboxCaption.textContent = caption ? caption.textContent : '';
-lightbox.classList.add('open');
-lightbox.setAttribute('aria-hidden', 'false');
-});
-});
+        <figure class="gallery-item">
+          <img src="imgs/new10.jpeg" alt="Tharayil Tourist Home Interior 9" />
+          <figcaption class="gallery-caption">Restful Ambience</figcaption>
+        </figure>
 
-function closeLightbox() {
-lightbox.classList.remove('open');
-lightbox.setAttribute('aria-hidden', 'true');
-lightboxImg.src = '';
-}
+        <figure class="gallery-item">
+          <img src="imgs/new11.jpeg" alt="Tharayil Tourist Home Interior 10" />
+          <figcaption class="gallery-caption">Room Details</figcaption>
+        </figure>
 
-lightboxClose.addEventListener('click', closeLightbox);
-lightbox.addEventListener('click', (e) => {
-if (e.target === lightbox) closeLightbox();
-});
-document.addEventListener('keydown', (e) => {
-if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
-});
-</script>
+        <figure class="gallery-item">
+          <img src="imgs/new12.jpeg" alt="Tharayil Tourist Home Interior 11" />
+          <figcaption class="gallery-caption">Ready for You</figcaption>
+        </figure>
 
-<script src="script.js?v=3"></script>
+        <figure class="gallery-item">
+          <img src="imgs/new13.jpeg" alt="Tharayil Tourist Home Interior 12" />
+          <figcaption class="gallery-caption">The Tharayil Experience</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Overlay -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close image">✕</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        &copy; 2026 Tharayil Tourist Home, Pulpally, Wayanad.
+        All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox script -->
+  <script>
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    galleryItems.forEach((item) => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        const caption = item.querySelector('figcaption');
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightboxCaption.textContent = caption ? caption.textContent : '';
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      lightboxImg.src = '';
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+  </script>
+
+  <script src="script.js?v=3"></script>
 
 </body>
 </html>
